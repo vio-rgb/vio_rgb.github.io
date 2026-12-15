@@ -1,9 +1,9 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Jordon Viola's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Jordon Viola
+Power BI, SQL, Workday, Python Polars.
 
 <div id="webaddress">
 <a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
